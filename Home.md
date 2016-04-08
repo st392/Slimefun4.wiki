@@ -13,8 +13,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 * Magical Items
 * Magical Gadgets
 * Magical Armor
-* Talismans - Tier I
- * Talismans - Tier II
+* Talismans
 * Technical Components
 * Miscellaneous
 * Armor
