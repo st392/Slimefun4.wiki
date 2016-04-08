@@ -1,0 +1,14 @@
+# Items
+The Itemscategory includes various items that have various functions such as Item Storage, Utilities or medical supplies.
+
+## Items
+* [Portable Crafter](https://github.com/mrCookieSlime/Slimefun4/wiki/Portable-Crafter)
+* [Portable Dustbin](https://github.com/mrCookieSlime/Slimefun4/wiki/Portable-Dustbin)
+* [Ender Backpack](https://github.com/mrCookieSlime/Slimefun4/wiki/Ender-Backpack)
+* [Rag](https://github.com/mrCookieSlime/Slimefun4/wiki/Medical-Supplies)
+* [Bandage](https://github.com/mrCookieSlime/Slimefun4/wiki/Medical-Supplies)
+* [Splint](https://github.com/mrCookieSlime/Slimefun4/wiki/Medical-Supplies)
+* [Vitamins](https://github.com/mrCookieSlime/Slimefun4/wiki/Medical-Supplies)
+* [Medicine](https://github.com/mrCookieSlime/Slimefun4/wiki/Medical-Supplies)
+* [Backpacks](https://github.com/mrCookieSlime/Slimefun4/wiki/Backpacks)
+* [Cooler](https://github.com/mrCookieSlime/Slimefun4/wiki/Cooler)
