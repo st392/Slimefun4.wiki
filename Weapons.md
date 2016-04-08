@@ -2,8 +2,7 @@
 The weapons category includes various items that can be used in PVP or PVE.
 
 ## Items
-* [Grandmas Walking Stick](https://github.com/mrCookieSlime/Slimefun4/wiki/Walking-Sticks)
-* Grandpas Walking Stick
+* [Walking Sticks](https://github.com/mrCookieSlime/Slimefun4/wiki/Walking-Sticks)
 * Sword of Beheading
 * Blade of Vampires
 * Seismic Axe
