@@ -1,2 +1,5 @@
 # Seismic Axe
-_"A portable Earthquake..."_ By creating a wave of blocks, this powerful iron axe pushes any entities away from it in a 10 by 1 range. The target gets pushed 4 blocks far on the direction the player using it is looking at. Right Clicking it triggers it, but it looses some of it's durability by doing so.
+_"A portable Earthquake..."_ 
+By creating a wave of blocks, this powerful iron axe pushes any entities away from it in an area of 10x1. 
+The target(s) get(s) pushed 4 blocks far into the direction the player who is using it looks at. 
+You can use this Item by right-clicking it, however it may lose some durability rather quickly.
