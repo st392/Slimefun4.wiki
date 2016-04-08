@@ -1,0 +1,2 @@
+#Cooler
+The cooler is a nifty gadget which ONLY allows you to store juices and smoothies, it can hold a total of 27 stacks of items. What is special about the cooler is, that when you loose hunger and you have stored a smoothie/juice it will automatically consume an item and restore your hunger bar.
