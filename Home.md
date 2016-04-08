@@ -3,7 +3,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 
 ## Categories
 * [Weapons](https://github.com/mrCookieSlime/Slimefun4/wiki/Weapons)
-* Items
+* [Items](https://github.com/mrCookieSlime/Slimefun4/wiki/Items)
 * Basic Machines
 * Energy and Electricity
 * Cargo Management
