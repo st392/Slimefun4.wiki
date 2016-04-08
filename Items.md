@@ -1,5 +1,5 @@
 # Items
-The Itemscategory includes various items that have various functions such as Item Storage, Utilities or medical supplies.
+The Items category includes various items that have various functions such as Item Storage, Utilities or medical supplies.
 
 ## Items
 * [Portable Crafter](https://github.com/mrCookieSlime/Slimefun4/wiki/Portable-Crafter)
