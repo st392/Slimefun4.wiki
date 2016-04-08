@@ -1,0 +1,2 @@
+# Soulbound Weapons
+The soulbound weapons are pretty self explanatory, you simply do not loose them on death. The 2 weapons that can be soulbound are the diamond sword and the bow. They pretty much function like normal weapons - you can put enchantments on them like a normal weapon.
