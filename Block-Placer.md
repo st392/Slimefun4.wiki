@@ -1,2 +1,2 @@
 #Block Placer
-The Block Placer is a machine which will place blocks on the direction it is looking at, if it is provided with a redstone signal. The Block Placer can be used to break blocks, if you supply it with an Autonomous Pickaxe, and a chest behind it. Then, a redstone pulse will break the block in front of it, and will transfer it into the chest behind it. With each breaking operation, 1 durability of the pickaxe will be consumed.
+The Block Placer is a machine which will place blocks from it's inventory in front of it, if it is provided with a redstone signal.
