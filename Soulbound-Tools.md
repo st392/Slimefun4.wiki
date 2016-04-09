@@ -1,0 +1,2 @@
+#Soulbound Tools
+The Soulbound Tools are the tools which won't be dropped on death, while they are in your inventory. The 4 tools that can be soulbound are the pickaxe, axe, shovel and hoe. You can enchant all of them just like a normal tool.
