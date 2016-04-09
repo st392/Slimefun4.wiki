@@ -1,2 +1,3 @@
 #Slimefun's Developer API
-adodgnjaoaksdrlghlksajghsavgalksdbrg
+
+WWVhaCwgSSB3aWxsIHdyaXRlIHRoaXMgb25lIGF0IHNvbWUgcG9pbnQuLi4=
