@@ -17,3 +17,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 * Technical Components
 * Miscellaneous
 * Armor
+
+## Extending Slimefun
+* [Available Slimefun Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
+* [Developer API](https://github.com/mrCookieSlime/Slimefun4/wiki/API)
