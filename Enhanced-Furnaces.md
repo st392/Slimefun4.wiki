@@ -14,5 +14,5 @@ The Enhanced Furnaces isa collection of a special type of furnaces, which have a
 |IX|5x|4x|2x|
 |X|5x|5x|2x|
 |XI|5x|5x|3x|
-|Reinforced Furnace|10x|10x|3x|
-|Carbonado Furnace|20x|10x|3x|
+|Reinforced|10x|10x|3x|
+|Carbonado Edged|20x|10x|3x|
