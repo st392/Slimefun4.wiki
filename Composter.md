@@ -1,0 +1,2 @@
+#Composter
+The Composter can be used to compost various materials. Some of the materials that it can compost are leaves into dirt, or wheat into netherwart. This can be especially useful if you do not have access to the Nether, or simply you are playing on a Skyblock server.
