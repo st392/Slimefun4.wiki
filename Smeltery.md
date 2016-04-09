@@ -8,4 +8,4 @@ Example of its setup:
 
 ###Suggestions
 * Put a piece of netherrack 2 blocks under the smeltery, so the fire instantly stays on.
-* Make a redstone clock leading into a dispenser filled with Flint & Steel. This will get rid of the rid of constantly needing to refire the smeltery, so you can focus only on crafting!
+* Make a redstone clock leading into a dispenser filled with Flint & Steel. This will get rid of the rid of constant need to refire the smeltery, so you can focus on crafting!
