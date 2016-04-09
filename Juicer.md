@@ -1,0 +1,2 @@
+#Juicer
+In the Juicer you can make juices, which you can use in the cooler. There are currently only 4 juice types, Apple, Watermelon, Carrot and Pumpkin, if you would like more juice types, the add-on [ExoticGarden](http://dev.bukkit.org/bukkit-plugins/exotic-garden/) adds a lot more of them.
