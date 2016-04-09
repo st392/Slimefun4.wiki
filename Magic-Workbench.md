@@ -1,5 +1,6 @@
 #Magic Workbench
-The Magic Workbench is the first machine you should make, if you want to get started with Magic. It can craft various things like Elemental Magical Wands, etc.
+The Magic Workbench is the first machine you should make when you want to get started with Magic. 
+It can craft various things like Elemental Staves, etc.
 
 An example of it's setup can been seen here:
 
