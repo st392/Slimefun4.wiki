@@ -5,4 +5,4 @@
     * [Basic Machines](https://github.com/mrCookieSlime/Slimefun4/wiki/Basic-Machines)
 * Slimefun Addons
     * [List of all Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
-    * [Basic Machines](https://github.com/mrCookieSlime/Slimefun4/wiki/API)
+    * [Developer API](https://github.com/mrCookieSlime/Slimefun4/wiki/API)
