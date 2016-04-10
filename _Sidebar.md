@@ -5,6 +5,7 @@
     * [Basic Machines](https://github.com/mrCookieSlime/Slimefun4/wiki/Basic-Machines)
     * [Tools](https://github.com/mrCookieSlime/Slimefun4/wiki/Tools)
     * [Food](https://github.com/mrCookieSlime/Slimefun4/wiki/Food)
+    * [Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Armor)
 * Slimefun Addons
     * [List of all Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
     * [Developer API](https://github.com/mrCookieSlime/Slimefun4/wiki/API)
