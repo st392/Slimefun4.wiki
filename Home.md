@@ -7,7 +7,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 * [Basic Machines](https://github.com/mrCookieSlime/Slimefun4/wiki/Basic-Machines)
 * [Tools](https://github.com/mrCookieSlime/Slimefun4/wiki/Tools)
 * [Food](https://github.com/mrCookieSlime/Slimefun4/wiki/Food)
-* Armor
+* [Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Armor)
 * Resources
 * Magical Gadgets
 * Talismans
