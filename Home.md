@@ -8,7 +8,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 * [Tools](https://github.com/mrCookieSlime/Slimefun4/wiki/Tools)
 * [Food](https://github.com/mrCookieSlime/Slimefun4/wiki/Food)
 * [Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Armor)
-* Resources
+* [Resources](https://github.com/mrCookieSlime/Slimefun4/wiki/Resources)
 * Magical Gadgets
 * Talismans
 * Energy and Electricity
