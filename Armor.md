@@ -1,2 +1,10 @@
 #Armor
 The Armor category adds various kinds of armor sets.
+
+* [Chain Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Chain-Armor)
+* [Damascus Steel Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Damascus-Steel-Armor)
+* [Gold Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Gold-Armor)
+* [Reinforced Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Reinforced-Armor)
+* [Gilded Iron Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Gilded-Iron-Armor)
+* [Scuba Set](https://github.com/mrCookieSlime/Slimefun4/wiki/Scuba-Set)
+* [Cactus Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Cactus-Armor)
