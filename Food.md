@@ -5,7 +5,7 @@ The Food category contains various foods and juices.
 * [Magic Sugar](https://github.com/mrCookieSlime/Slimefun4/wiki/Magic-Sugar)
 * [Monster Jerky](https://github.com/mrCookieSlime/Slimefun4/wiki/Monster-Jerky)
 * [Apple Juice](https://github.com/mrCookieSlime/Slimefun4/wiki/Juices)
-* [CarrotJuice](https://github.com/mrCookieSlime/Slimefun4/wiki/Juices)
+* [Carrot Juice](https://github.com/mrCookieSlime/Slimefun4/wiki/Juices)
 * [Melon Juice](https://github.com/mrCookieSlime/Slimefun4/wiki/Juices)
 * [Pumpkin Juice](https://github.com/mrCookieSlime/Slimefun4/wiki/Juices)
 * [Golden Apple Juice](https://github.com/mrCookieSlime/Slimefun4/wiki/Juices)
