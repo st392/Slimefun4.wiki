@@ -3,3 +3,5 @@ The Food category adds a total of 5 juices. The *Apple*, *Carrot*, *Melon*, *Pum
 
 ###Golden Apple Juice
 When consuming a Golden Apple Juice, it will give you Absorption for 20 seconds.
+
+_If you are looking for more Juices, check out the Slimefun Addon [ExoticGarden](http://dev.bukkit.org/bukkit-plugins/exotic-garden/)_
