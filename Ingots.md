@@ -2,8 +2,6 @@
 Slimefun adds a total of 25 new ingots and alloys. Below you can see them in their corresponding categories.
 
 ##Ingots
-* Nickel Ingot
-* Cobalt Ingot
 * Copper Ingot
 * Tin Ingot
 * Silver Ingot
@@ -19,6 +17,7 @@ Slimefun adds a total of 25 new ingots and alloys. Below you can see them in the
 * Hardened Metal
 * Gilded Iron
 * Redstone Alloy Ingot
+* Ferrosilicon
 * Damascus Steel Ingot
 * Steel Ingot
 * Aluminum Bronze Ingot
@@ -27,5 +26,6 @@ Slimefun adds a total of 25 new ingots and alloys. Below you can see them in the
 * Bronze Ingot
 * Billon Ingot
 * Duralumin Ingot
+* Nickel Ingot
+* Cobalt Ingot
 * Solder Ingot
-* Ferrosilicon
