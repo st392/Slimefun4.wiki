@@ -1,0 +1,2 @@
+#Oil
+The Oil is an important resource if you want to create some end-game machines, as it is used to make **Plastic Sheets**, or it can be turned into **Fuel**, which can be burned into a **Combustion Generator** to create a moderate amount of power.
