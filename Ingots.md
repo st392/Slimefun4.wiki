@@ -1,7 +1,7 @@
 #Ingots
 Slimefun adds a total of 25 new ingots and alloys. Below you can see them in their corresponding categories.
 
-#Ingots
+##Ingots
 * Nickel Ingot
 * Cobalt Ingot
 * Copper Ingot
@@ -13,7 +13,7 @@ Slimefun adds a total of 25 new ingots and alloys. Below you can see them in the
 * Magnesium Ingot
 * Gold Ingot (4-24 Carat)
 
-#Alloys
+##Alloys
 * Blistering Ingot
 * Reinforced Alloy Ingot
 * Hardened Metal
