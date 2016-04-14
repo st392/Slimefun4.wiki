@@ -21,6 +21,7 @@ Slimefun adds a total of 25 new ingots and alloys. Below you can see them in the
 * Damascus Steel Ingot
 * Steel Ingot
 * Aluminum Bronze Ingot
+* Aluminum Brass Ingot
 * Corinthian Bronze Ingot
 * Brass Ingot
 * Bronze Ingot
