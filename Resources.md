@@ -5,4 +5,4 @@ The Resources category includes all of the base materials for Slimefun crafting.
 * [Dusts](https://github.com/mrCookieSlime/Slimefun4/wiki/Dusts)
 * [Valuables](https://github.com/mrCookieSlime/Slimefun4/wiki/Valuables)
 * [Oil](https://github.com/mrCookieSlime/Slimefun4/wiki/Oil)
-* [Uranium](https://github.com/mrCookieSlime/Slimefun4/wiki/Uranium)
+* [Radioactive Elements](https://github.com/mrCookieSlime/Slimefun4/wiki/Radioactive-Elements)
