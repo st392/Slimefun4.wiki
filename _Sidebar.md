@@ -7,6 +7,11 @@
     * [Food](https://github.com/mrCookieSlime/Slimefun4/wiki/Food)
     * [Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Armor)
     * [Resources](https://github.com/mrCookieSlime/Slimefun4/wiki/Resources)
+         * [Ingots](https://github.com/mrCookieSlime/Slimefun4/wiki/Ingots)
+         * [Dusts](https://github.com/mrCookieSlime/Slimefun4/wiki/Dusts)
+         * [Valuables](https://github.com/mrCookieSlime/Slimefun4/wiki/Valuables)
+         * [Oil](https://github.com/mrCookieSlime/Slimefun4/wiki/Oil)
+         * [Radioactive Elements](https://github.com/mrCookieSlime/Slimefun4/wiki/Radioactive-Elements)
 * Slimefun Addons
     * [List of all Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
     * [Developer API](https://github.com/mrCookieSlime/Slimefun4/wiki/API)
