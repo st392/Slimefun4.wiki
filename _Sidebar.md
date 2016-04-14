@@ -10,7 +10,7 @@
          * [Ingots](https://github.com/mrCookieSlime/Slimefun4/wiki/Ingots)
          * [Dusts](https://github.com/mrCookieSlime/Slimefun4/wiki/Dusts)
          * [Valuables](https://github.com/mrCookieSlime/Slimefun4/wiki/Valuables)
-         * [Oil](https://github.com/mrCookieSlime/Slimefun4/wiki/Oil)
+         * [Oil/Fuel](https://github.com/mrCookieSlime/Slimefun4/wiki/Oil)
          * [Radioactive Elements](https://github.com/mrCookieSlime/Slimefun4/wiki/Radioactive-Elements)
 * Slimefun Addons
     * [List of all Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
