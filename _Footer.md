@@ -7,9 +7,8 @@ and state your interest in applying as a Wiki Staff Member.
 
 ## Wiki Staff:
 
-* mrCookieSlime 
+### mrCookieSlime 
+![](https://crafatar.com/avatars/mrCookieSlime?size=100&overlay)
 
-![](https://crafatar.com/avatars/mrCookieSlime?size=100&overlay)   
-* John000708
-
+### John000708
 ![](https://crafatar.com/avatars/John000708?size=100&overlay)
