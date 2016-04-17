@@ -1,5 +1,5 @@
 #Enhanced Furnaces
-The Enhanced Furnaces isa collection of a special type of furnaces, which have an enhanced processing speed, fuel efficiency or luck. Currently, there are a total of 13 enhanced furnaces. In the following table you can see their modifiers:
+The Enhanced Furnaces is a collection of a special type of furnaces, which have an enhanced processing speed, fuel efficiency or luck. Currently, there are a total of 13 enhanced furnaces. In the following table you can see their modifiers:
 
 | Tier | Processing Speed | Fuel Efficiency | Luck Multiplier |
 | :----: |:----------------: |:---------------: |:---------------: |
