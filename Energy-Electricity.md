@@ -1,0 +1,37 @@
+## Items
+
+* Energy Regulator
+* Energy Capacitor
+* Solar Generator
+* Charging Station
+* Electric Furnace
+* Electric Gold Pan
+* Electric Dust Washer
+* Electric Ingot Factory
+* Electric Ore Grinder
+* Heated Pressure Chamber
+* Coal Generator
+* Lava Generator
+* Combustion Generator
+* Nuclear Reactor
+* Auto Enchanter
+* Auto Disenchanter
+* Auto Anvil
+* Multimeter
+* Programmable Android
+* Advanced Programmable Android
+* Empowered Programmable Android
+* Refinery
+* Food Fabricator
+* Auto-Breeder
+* Animal Growth Accelerator
+* EXP Collecter
+* Food Composter
+* Crop Growth Accelerator
+* Freezer
+* Automated Crafting Chamber
+* Reactor Access Port
+* Fluid Pump
+* Carbon Press
+* Electric Smeltery
+* Wither Assembler
