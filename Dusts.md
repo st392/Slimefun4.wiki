@@ -1,5 +1,5 @@
 #Dusts
-Slimefun adds a total of 9 dusts, which can be used in [Ingot/Alloy](https://github.com/mrCookieSlime/Slimefun4/wiki/Ingots) smelting. Below you can see all of them listed.
+Slimefun adds a total of 9 dusts, which can be used in [Ingot/Alloy](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots) smelting. Below you can see all of them listed.
 
 **From most common to rarest:**
 * Iron Dust
