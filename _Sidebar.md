@@ -12,6 +12,8 @@
          * [Valuables](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Valuables)
          * [Oil/Fuel](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Oil)
          * [Radioactive Elements](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Elements)
+    * [Energy-Electricity](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Electricity)
+         * [Energy Regulator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Regulator)
     * [Magical Gadgets](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Magical-Gadgets)
 * Slimefun Addons
     * [List of all Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
