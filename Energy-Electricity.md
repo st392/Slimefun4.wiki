@@ -1,6 +1,6 @@
 ## Items
 
-* Energy Regulator
+* [Energy Regulator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Regulator)
 * Energy Capacitor
 * Solar Generator
 * Charging Station
