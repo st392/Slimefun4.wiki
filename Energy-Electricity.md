@@ -2,7 +2,7 @@
 
 * [Energy Regulator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Regulator)
 * [Energy Capacitor](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Capacitor)
-* Solar Generator
+* [Solar Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Solar-Generator)
 * Charging Station
 * Electric Furnace
 * Electric Gold Pan
