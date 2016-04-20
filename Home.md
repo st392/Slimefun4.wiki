@@ -2,13 +2,13 @@
 This is the main wiki page for Slimefun 4. Navigate to the various categories using the hyperlinks below.
 
 ## Categories
-* [Weapons](https://github.com/mrCookieSlime/Slimefun4/wiki/Weapons)
-* [Various Items](https://github.com/mrCookieSlime/Slimefun4/wiki/Items)
-* [Basic Machines](https://github.com/mrCookieSlime/Slimefun4/wiki/Basic-Machines)
-* [Tools](https://github.com/mrCookieSlime/Slimefun4/wiki/Tools)
-* [Food](https://github.com/mrCookieSlime/Slimefun4/wiki/Food)
-* [Armor](https://github.com/mrCookieSlime/Slimefun4/wiki/Armor)
-* [Resources](https://github.com/mrCookieSlime/Slimefun4/wiki/Resources)
+* [Weapons](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Weapons)
+* [Various Items](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Items)
+* [Basic Machines](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Basic-Machines)
+* [Tools](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Tools)
+* [Food](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Food)
+* [Armor](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Armor)
+* [Resources](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Resources)
 * Magical Gadgets
 * Talismans
 * Energy and Electricity
@@ -17,4 +17,4 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 
 ## Extending Slimefun
 * [Available Slimefun Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
-* [Developer API](https://github.com/mrCookieSlime/Slimefun4/wiki/API)
+* [Developer API](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API)
