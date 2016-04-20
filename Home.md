@@ -9,7 +9,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 * [Food](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Food)
 * [Armor](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Armor)
 * [Resources](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Resources)
-* Magical Gadgets
+* [Magical Gadgets](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Magical-Gadgets)
 * Talismans
 * [Energy and Electricity](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Electricity)
 * Cargo Management
