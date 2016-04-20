@@ -24,5 +24,5 @@ An Energy Regulator is necessary for any transfer of energy between machines, ge
 
 ##Trivia
 
-*  If a machine is placed in the radius of the Energy Regulator, the machine extends the Energy Regulator's range of effect around that machine. This means you can have one energy regulator for every single machine in the game.
+*  If a machine is placed in the radius of the Energy Regulator, the machine extends the Energy Regulator's range of effect around that machine. This means you can have one energy regulator for every single machine added with Slimefun even if they are not touching.
 
