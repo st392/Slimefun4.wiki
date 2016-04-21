@@ -11,7 +11,7 @@
          * [Dusts](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Dusts)
          * [Valuables](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Valuables)
          * [Oil/Fuel](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Oil)
-         * [Radioactive Elements](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Elements)
+         * [Radioactive Materials](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Materials)
     * [Energy and Electricity](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Electricity)
     * [Magical Gadgets](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Magical-Gadgets)
 * Slimefun Addons
