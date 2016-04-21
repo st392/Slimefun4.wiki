@@ -10,10 +10,10 @@ The Solar Generator is an easy generator for getting power since it requires no 
 
 | Tier | Ingredients |
 | :----: |:----------------: |
-|Base|3x Solar Panel<br>2x Aluminum Ingot<br>1x Electric Motor|
-|Advanced|4x Solar Generator<br>4x Aluminum Ingot<br>1x Redstone|
-|Carbonado|4x Advanced Solar Generator<br>4x Aluminum<br>1x Carbonado|
-|Energized|4x Carbonado Solar Generator<br>4x Blistering Ingot<br>1x Electromagnet|
+|Base|3x Solar Panel<br>2x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Electric Motor|
+|Advanced|4x Solar Generator<br>4x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Redstone|
+|Carbonado|4x Advanced Solar Generator<br>4x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Carbonado|
+|Energized|4x Carbonado Solar Generator<br>4x [Blistering Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Electromagnet|
 
 ***
 ##Power Generation
