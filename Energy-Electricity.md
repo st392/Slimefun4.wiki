@@ -5,7 +5,7 @@
 * [Solar Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Solar-Generator)
 * [Charging Station](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Charging-Station)
 * [Electric Furnace](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Electric-Furnace)
-* Electric Gold Pan
+* [Electric Gold Pan](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Electric-Gold-Pan)s
 * Electric Dust Washer
 * Electric Ingot Factory
 * Electric Ore Grinder
