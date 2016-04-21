@@ -5,4 +5,4 @@ The Resources category includes all of the base materials for Slimefun crafting.
 * [Dusts](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Dusts)
 * [Valuables](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Valuables)
 * [Oil/Fuel](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Oil)
-* [Radioactive Elements](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Elements)
+* [Radioactive Materials](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Materials)
