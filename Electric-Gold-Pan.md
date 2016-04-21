@@ -17,10 +17,10 @@ The Electric Gold Pan will turn Gravel into Sifted Ore. Sifted Ore then can be u
 ***
 ##Energy Usage
 
-| Tier | Speed | Energy Usage |
-| :----: |:----------------: | :------------: |
-|I|4 seconds (x1)|2 J/sec|
-|II|2 seconds (x3)|4 J/sec|
-|III|1 second (x10)|14 J/sec|
+| Tier | Speed | Energy Usage | Buffer |
+| :----: |:----------------: | :------------: | :------: |
+|I|4 seconds (x1)|2 J/sec|128 J Buffer|
+|II|2 seconds (x3)|4 J/sec|128 J Buffer|
+|III|1 second (x10)|14 J/sec|512 J Buffer|
 
-No Buffer
+
