@@ -1,7 +1,7 @@
 ***
 ##Use
 
-The Electric Gold Pan will turn Gravel into Sifted Ore. Sifted Ore then can be used to create [Dusts](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Dusts).
+The Electric Gold Pan will turn any Gravel put into it into Sifted Ore. It has the same function as a [Gold Pan](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Gold-Pan).
 ***
 
 ## Crafting
@@ -23,5 +23,14 @@ The Electric Gold Pan will turn Gravel into Sifted Ore. Sifted Ore then can be u
 |II|2 seconds (x3)|4 J/sec|128 J Buffer|
 |III|1 second (x10)|14 J/sec|512 J Buffer|
 
+
+***
+##Output Percentages
+
+| Output | Percentage |
+| :------: | :----------: |
+|Sifted Ore|xx%|
+|Flint|xx%|
+|Clay|xx%|
 
 ***
