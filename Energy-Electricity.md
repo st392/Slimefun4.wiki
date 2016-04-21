@@ -9,6 +9,7 @@
 * Electric Dust Washer
 * Electric Ingot Factory
 * Electric Ore Grinder
+* Electric Smeltery
 * Heated Pressure Chamber
 * Coal Generator
 * Lava Generator
@@ -18,9 +19,7 @@
 * Auto Disenchanter
 * Auto Anvil
 * Multimeter
-* Programmable Android
-* Advanced Programmable Android
-* Empowered Programmable Android
+* Programmable Androids
 * Refinery
 * Food Fabricator
 * Auto-Breeder
@@ -33,5 +32,4 @@
 * Reactor Access Port
 * Fluid Pump
 * Carbon Press
-* Electric Smeltery
 * Wither Assembler
