@@ -10,7 +10,7 @@ The Solar Generator is an easy generator for getting power since it requires no 
 
 | Tier | Ingredients |
 | :----: |:----------------: |
-|Base|3x Solar Panel<br>2x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Electric Motor|
+|Base|3x Solar Panel<br>3x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Electric Motor|
 |Advanced|4x Solar Generator<br>4x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Redstone|
 |Carbonado|4x Advanced Solar Generator<br>4x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Carbonado|
 |Energized|4x Carbonado Solar Generator<br>4x [Blistering Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x Electromagnet|
@@ -18,11 +18,9 @@ The Solar Generator is an easy generator for getting power since it requires no 
 ***
 ##Power Generation
 
-| Tier | J per sec |
-| :----: |:----------------: |
-|Base|4 J/sec|
-|Advanced|16 J/sec|
-|Carbonado|64 J/sec|
-|Energized|256 J/sec [128 J/sec at night]|
-
-No Energy Buffer
+| Tier | J per sec | Buffer |
+| :----: |:----------------: | :------: |
+|Base|4 J/sec<br>0 J/sec at night| *X* |
+|Advanced|16 J/sec<br>0 J/sec at night| *X* |
+|Carbonado|64 J/sec<br>0 J/sec at night| *X* |
+|Energized|256 J/sec <br>128 J/sec at night| *X* |
