@@ -13,10 +13,10 @@ They are also used in the crafting of some other machines, i.e. the Fluid Pump.
 
 | Tier | Ingredients |
 | :----: |:----------------: |
-|Small|4x Duralumin Ingot<br>2x Redstone Alloy Ingot<br>2x Redstone<br>1x Sulfate|
-|Medium|4x Billon Ingot<br>2x Redstone Alloy Ingot<br>2x Redstone<br>1x Small Energy Capacitor|
-|Big|4x Steel Ingot<br>2x Redstone Alloy Ingot<br>2x Redstone<br>1x Medium Energy Capacitor|
-|Large|4x Reinforced Alloy Ingot<br>2x Redstone Alloy Ingot<br>2x Redstone<br>1x Big Energy Capacitor|
+|Small|4x [Duralumin Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x [Redstone Alloy Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x Redstone<br>1x Sulfate|
+|Medium|4x [Billon Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x [Redstone Alloy Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x Redstone<br>1x Small Energy Capacitor|
+|Big|4x [Steel Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x [Redstone Alloy Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x Redstone<br>1x Medium Energy Capacitor|
+|Large|4x [Reinforced Alloy Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x [Redstone Alloy Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>2x Redstone<br>1x Big Energy Capacitor|
 |Carbonado Edged|4x Carbonado<br>2x Redstone Alloy Ingot<br>2x Redstone<br>1x Large Energy Capacitor|
 
 ***
