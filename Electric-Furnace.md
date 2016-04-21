@@ -1,7 +1,7 @@
 ***
 ##Use
 
-The Electric Furnace is a replacement for the vanilla furnace, but it uses electricity instead of fuel. It smelts vanilla ores, but it will not turn Slimefun dusts into ingots.
+The Electric Furnace is a replacement for the vanilla furnace, but it uses electricity instead of fuel. It smelts vanilla ores, but it will not turn Slimefun [dusts](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Dusts) into ingots.
 ***
 
 ## Crafting
