@@ -12,7 +12,7 @@ The Electric Gold Pan will turn Gravel into Sifted Ore. Sifted Ore then can be u
 | :----: |:----------------: |
 |I|2x Flint<br>3x [Aluminum Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x [Gold Pan](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Gold-Pan)<br>1x Electric Motor|
 |II|2x Iron Ingot<br>3x [Duralumin Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x [Gold Pan](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Gold-Pan)<br>x1 Electric Gold Pan I|
-|III|2x Electric Motor<br>2x Cobalt Ingot<br>1x [Blistering Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x [Gold Pan](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Gold-Pan)<br>1x Electric Gold Pan II|
+|III|2x Electric Motor<br>2x [Cobalt Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Gold-Pan)<br>1x [Blistering Ingot](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots)<br>1x [Gold Pan](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Gold-Pan)<br>1x Electric Gold Pan II|
 
 ***
 ##Energy Usage
