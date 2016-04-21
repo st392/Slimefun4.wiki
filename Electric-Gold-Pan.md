@@ -24,3 +24,4 @@ The Electric Gold Pan will turn Gravel into Sifted Ore. Sifted Ore then can be u
 |III|1 second (x10)|14 J/sec|512 J Buffer|
 
 
+***
