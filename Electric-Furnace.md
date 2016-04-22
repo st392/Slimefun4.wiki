@@ -1,4 +1,9 @@
 ***
+**Energy Networks**
+>This Machine runs on Energy, so the following article requires you to have decent knowledge about [Energy Networks](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Regulators)
+>before reading any further.
+
+***
 ##Use
 
 The Electric Furnace is a replacement for the vanilla furnace, but it uses electricity instead of fuel. It smelts vanilla ores, but it will not turn Slimefun [Dusts](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Dusts) into [Ingots or Alloys](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Ingots).
