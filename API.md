@@ -14,5 +14,6 @@ In addition to that, go to your _plugin.yml_ and add the following line:
 
 ***
 
+## Basic Items - Creating your own Item
 
-_Work In Progress_
+// TODO
