@@ -7,4 +7,7 @@ In order to access Slimefun's API in your Plugin, you will have to add the follo
 * CS-CoreLib ([Latest](http://dev.bukkit.org/bukkit-plugins/cs-corelib/files/))
 * Slimefun ([Latest](http://dev.bukkit.org/bukkit-plugins/slimefun/files/))
 
+***
+
+
 _Work In Progress_
