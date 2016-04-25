@@ -1,4 +1,10 @@
 ***
+# Table of Contents
+1. [Basics - Setting up your Build Path](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#basics---setting-up-your-build-path)
+2. [Level 1 - Creating your own Category](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-1-creating-your-own-category)
+3. [Level 2 - Creating your own Item](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-2-creating-your-own-item)
+
+***
 
 ## Basics - Setting up your Build Path.
 
