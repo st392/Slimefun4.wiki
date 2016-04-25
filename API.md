@@ -22,6 +22,15 @@ To do that use one of the following Constructors:
 
 `new Category(ItemStack item)`
 >This will create a Category with that ItemStack as it's Item.
->
->Example:
->new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&bDiamond Category", "", "&a> Click to open");
+
+`new Category(ItemStack item, int level)`
+>This will create a Category with that ItemStack as it's Item and a certain Level (aka "priority" in the Slimefun Guide).
+
+`new LockedCategory(ItemStack item, Category... categories)`
+>This will create a Category with that ItemStack as it's Item that requires the User
+>to complete all Categories specified before being able to access this Category
+
+`new LockedCategory(ItemStack item, int level, Category... categories)`
+>This will create a Category with that ItemStack as it's Item and a certain Level (aka "priority" in the Slimefun Guide)
+>that requires the User
+>to complete all Categories specified before being able to access this Category
