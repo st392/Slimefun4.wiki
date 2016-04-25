@@ -64,6 +64,8 @@ First off, we need to start with the Constructor of the class "SlimefunItem".
 **Example Code:**
 ***
 `Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open"));`
+
 `SlimefunItem item = new SlimefunItem(category, new CustomItem(new MaterialData(Material.DIAMOND), "&aGreen Diamond"), "GREEN_DIAMOND", RecipeType.ENHANCED_CRAFTING_TABLE,`
+
 `new ItemStack[] {null, new ItemStack(Material.DIAMOND), null, null, new ItemSrack(Material.DIRT), null, null, new ItemStack(Material.DIAMOND), null}`
 ***
