@@ -14,7 +14,7 @@ In addition to that, go to your _plugin.yml_ and add the following line:
 
 ***
 
-## Level 1: Creating your own Item
+## Level 1: Creating your own Category
 
 Slimefun allows you to register Items in the Slimefun Guide with very few lines of code.
 But before you start creating your Item, you will have to create a Category (unless you want to use one of the built-in Categories).
@@ -34,3 +34,7 @@ To do that use one of the following Constructors:
 >This will create a Category with that ItemStack as it's Item and a certain Level (aka "priority" in the Slimefun Guide)
 >that requires the User
 >to complete all Categories specified before being able to access this Category
+
+_Example Code:_
+
+`Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open");`
