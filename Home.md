@@ -10,7 +10,7 @@ This is the main wiki page for Slimefun 4. Navigate to the various categories us
 * [Armor](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Armor)
 * [Resources](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Resources)
 * [Magical Gadgets](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Magical-Gadgets)
-* Talismans
+* [Talismans](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Talismans)
 * [Energy and Electricity](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Electricity)
 * Cargo Management
 * Crafting Components
