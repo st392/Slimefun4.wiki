@@ -39,3 +39,31 @@ To do that use one of the following Constructors:
 ***
 `Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open"));`
 ***
+
+## Level 2: Creating your own Item
+
+Now that you have your Category set up (if you didn't skip this Step) we can start creating our
+very first Item which will appear in the Slimefun Guide.
+This Item will automatically be added to Slimefun's Items.yml, whitelist.yml and so on.
+
+_In case you did skip the previous step, use Categories.RESOURCES or any other Category from the Categories class instead of "category"_
+
+First off, we need to start with the Constructor of the class "SlimefunItem".
+
+`new SlimefunItem(Category category, ItemStack item, String id, RecipeType recipeType, ItemStack[] recipe)`
+>This may seem a bit complicated but it really is not.
+>"category" stands for the Category we created earlier.
+>"item" refers to the ItemStack which will be treated like the Slimefun Item we want to register.
+>"recipeType" determines the Machine in which this Item is crafted in.
+>"recipe" is an ItemStack Array which needs to have a length of 9, each ItemStack standing for its own Slot in the Recipe.
+
+>Other values that can be appended to the constructor are:
+>"boolean ghost" = Items that won't appear in the Guide
+>"ItemStack recipeOutput" = A custom ItemStack that will be the result of the Recipe (default: The Slimefun Item's ItemStack)
+
+**Example Code:**
+***
+`Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open"));`
+`SlimefunItem item = new SlimefunItem(category, new CustomItem(new MaterialData(Material.DIAMOND), "&aGreen Diamond"), "GREEN_DIAMOND", RecipeType.ENHANCED_CRAFTING_TABLE,`
+`new ItemStack[] {null, new ItemStack(Material.DIAMOND), null, null, new ItemSrack(Material.DIRT), null, null, new ItemStack(Material.DIAMOND), null}`
+***
