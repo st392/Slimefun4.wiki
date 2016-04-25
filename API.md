@@ -35,6 +35,5 @@ To do that use one of the following Constructors:
 >that requires the User
 >to complete all Categories specified before being able to access this Category
 
-_Example Code:_
-
+**Example Code:**
 `Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open"));`
