@@ -37,4 +37,4 @@ To do that use one of the following Constructors:
 
 _Example Code:_
 
-`Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open");`
+`Category category = new Category(new CustomItem(new MaterialData(Material.DIAMOND), "&4Awesome Diamond Category", "", "&a> Click to open"));`
