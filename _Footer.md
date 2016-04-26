@@ -18,3 +18,6 @@ and state your interest in applying as a Wiki Staff Member.
 
 ### J2-theB
 >![](https://crafatar.com/avatars/J_2_the_B?size=100&overlay)
+
+### cowassassin
+>![](https://crafatar.com/avatars/cowassassin?size=100&overlay)
