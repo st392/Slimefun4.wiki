@@ -1,0 +1,1 @@
+The Cargo Motor is necessary in crafting the **Cargo Manager** and **Cargo Node** (Connector). 
