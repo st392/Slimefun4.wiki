@@ -1,1 +1,1 @@
-The Cargo Motor is necessary in crafting the **Cargo Manager** and **Cargo Node (Connector)**. This allows both machines to operate. However, it is not required to be placed for the Cargo Management System.
+The Cargo Motor is necessary in crafting the **Cargo Manager** and **Cargo Node (Connector)**. This allows both machines to operate. However, it is not required to be placed for the Cargo Management System to function.
