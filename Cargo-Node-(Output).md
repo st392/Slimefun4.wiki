@@ -1,1 +1,0 @@
-The Cargo Node (Output) is the end of a Cargo Management signal. It must be placed on top or on the side of a chest or machine. If items are placed into the chest or machine with a **Cargo Node (Input)**, they will be carried to the chest with the Cargo Node (Output). On right click, the Cargo Node will open a menu in which you can change the **Channel**.
