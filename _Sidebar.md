@@ -14,6 +14,7 @@
          * [Radioactive Materials](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Materials)
     * [Magical Gadgets](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Magical-Gadgets)
     * [Energy and Electricity](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Electricity)
+    * [Cargo Management](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Cargo-Management)
 * Slimefun Addons
     * [List of all Addons](http://dev.bukkit.org/bukkit-plugins/slimefun/pages/addons/)
     * [Developer API](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API)
