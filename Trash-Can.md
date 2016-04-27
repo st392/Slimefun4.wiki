@@ -1,0 +1,1 @@
+A Trash Can is a machine that can dispose of any items. Simply place it and right click, put any items you don't want into the popup, and exit the menu. These items will vanish, and once in the menu, gone forever!
