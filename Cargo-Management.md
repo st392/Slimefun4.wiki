@@ -3,6 +3,7 @@ The Cargo Management category includes machines that are part of a system in whi
 ## Systems
 * [Cargo Management System] (https://github.com/TheBusyBiscuit/Slimefun4/wiki/Cargo-Management-System)
 * [Channels] (https://github.com/TheBusyBiscuit/Slimefun4/wiki/Cargo-Management-Channels)
+
 ## Items
 * [Cargo Motor] (https://github.com/TheBusyBiscuit/Slimefun4/wiki/Cargo-Motor)
 * [Cargo Manager] (https://github.com/TheBusyBiscuit/Slimefun4/wiki/Cargo-Manager)
