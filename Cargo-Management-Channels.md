@@ -1,0 +1,1 @@
+Cargo Management Channels are different sets of **Cargo Management Nodes** and chests and/or machines. There are 16 Channels that connect to different **Cargo Managers**. To edit the Channel on which a **Cargo Input Node** or **Advanced Cargo Output Node** runs, simply right click and use the arrows in the menu. 
