@@ -15,6 +15,3 @@ and state your interest in applying as a Wiki Staff Member.
 
 ### ipodtouch0218
 >![](https://crafatar.com/avatars/ipodtouch0218?size=100&overlay)
-
-### J2-theB
->![](https://crafatar.com/avatars/J_2_the_B?size=100&overlay)
