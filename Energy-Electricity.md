@@ -2,14 +2,14 @@
 
 * Automated Crafting Chamber
 * Animal Growth Accelerator
-* Auto Anvil
+* [Auto Anvil](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Auto-Anvil)
 * Auto Breeder
 * Auto Dis-Enchanter
 * Auto Enchanter
 * Carbon Press
 * [Charging Station](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Charging-Station)
-* Coal Generator
-* Combustion Generator
+* [Coal Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Coal-Generator)
+* [Combustion Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Combustion-Generator]
 * Crop Growth Accelerator
 * [Energy Capacitor](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Capacitor)
 * Electric Dust Washer
@@ -25,7 +25,7 @@
 * Food Fabricator
 * Freezer
 * Heated Pressure Chamber
-* Lava Generator
+* [Lava Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Lava-Generator)
 * Multimeter
 * Nuclear Reactor
 * Programmable Androids
