@@ -9,7 +9,7 @@
 * Carbon Press
 * [Charging Station](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Charging-Station)
 * [Coal Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Coal-Generator)
-* [Combustion Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Combustion-Generator]
+* [Combustion Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Combustion-Generator)
 * Crop Growth Accelerator
 * [Energy Capacitor](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Capacitor)
 * Electric Dust Washer
