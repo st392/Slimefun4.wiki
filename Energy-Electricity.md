@@ -4,8 +4,8 @@
 * Animal Growth Accelerator
 * [Auto Anvil](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Auto-Anvil)
 * Auto Breeder
-* Auto Dis-Enchanter
-* Auto Enchanter
+* [Auto Dis-Enchanter](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Auto-Disenchanter)
+* [Auto Enchanter](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Auto-Enchanter)
 * Carbon Press
 * [Charging Station](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Charging-Station)
 * [Coal Generator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Coal-Generator)
