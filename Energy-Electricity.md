@@ -19,7 +19,7 @@
 * Electric Ore Grinder
 * [Energy Regulator](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Regulator)
 * Electric Smeltery
-* EXP Collector
+* [EXP Collector](https://github.com/TheBusyBiscuit/Slimefun4/wiki/EXP-Collector)
 * Fluid Pump
 * Food Composter
 * Food Fabricator
