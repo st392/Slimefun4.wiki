@@ -6,7 +6,7 @@
 ***
 ##Use
 
-The Auto Disenchanter is a machine that is used to take off Enchantments via Enchanted Books on Slimefun or Vanilla Items. The amount of enchantments on the item determines the amount of time the item will take to disenchant. Enchantments that do not work on items, (ex. Efficiency on a Sword), will be applied but won't take extra time. The machine will output the un-enchanted item and a enchanted book.
+The Auto Enchanter is a machine that is used to apply Enchantments via Enchanted Books onto Slimefun Items. The amount of enchantments on the enchanted books determines the amount of time the item will take to enchant. Enchantments that do not work on items, (ex. Efficiency on a Sword), will be applied but won't take extra time. The machine will output the item and a normal book.
 ***
 ##Energy Usage
 
@@ -14,7 +14,7 @@ The Auto-Enchanter has a buffer of 128 J
 
 | # of Enchantments | J per sec | Time | Total |
 | :-----------------: | :---------: | :----: | :-----: |
-|One|18 J/sec|1m 40s|1.8 kJ|
-|Two|18 J/sec|3m 20s|3.6 kJ|
+|One|18 J/sec|1m 15s|1.35 kJ|
+|Two|18 J/sec|2m 30s|2.7 kJ|
 etc...
 
