@@ -1,3 +1,9 @@
+
+***
+**Energy Networks**
+>This Machine runs on Energy, so the following article requires you to have decent knowledge about [Energy Networks](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Regulator)
+>before reading any further.
+
 ***
 ##Use
 
