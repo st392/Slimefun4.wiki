@@ -13,6 +13,7 @@
          * [Oil/Fuel](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Oil)
          * [Radioactive Materials](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Radioactive-Materials)
     * [Magical Gadgets](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Magical-Gadgets)
+    * [Talismans](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Talismans)
     * [Energy and Electricity](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Energy-Electricity)
     * [Cargo Management](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Cargo-Management)
 * Slimefun Addons
