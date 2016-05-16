@@ -99,15 +99,17 @@ Now your Slimefun Item/Block will not yet appear in the Slimefun Guide, nor will
 And you're done! Your new Slimefun Item/Block will now appear in your Slimefun Guide.
 
 To add a new Research to your Item, call the Research Constructor first:
+
 `Research research = new Research(int id, String name, int level)`
-id = A unique value
-name = The Name of your Research
-level = The default amount of xp levels this Research costs
 
 To tell Slimefun that this Research and your Slimefun item belong together, simply call
+
 `research.addItems(SlimefunItem... items)`
+
 and call
+
 `research.register();`
+
 afterwards to register your Research.
 
 **Example Code:**
