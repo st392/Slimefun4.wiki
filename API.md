@@ -3,7 +3,8 @@
 1. [Basics - Setting up your Build Path](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#basics---setting-up-your-build-path)
 2. [Level 1 - Creating your own Category](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-1-creating-your-own-category)
 3. [Level 2 - Creating your own Item](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-2-creating-your-own-item)
-3. [Level 2 - Creating your own Block](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-2-creating-your-own-block)
+4. [Level 3 - Creating your own Block](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-3-creating-your-own-block)
+5. [Level 4 - Registering your Item/Block and adding a Research](https://github.com/TheBusyBiscuit/Slimefun4/wiki/API#level-4-registering-your-slimefun-itemblock-and-adding-a-research)
 
 ***
 
@@ -75,7 +76,7 @@ First off, we need to start with the Constructor of the class "SlimefunItem".
 `SlimefunItem item = new SlimefunItem(category, new CustomItem(new MaterialData(Material.DIAMOND), "&aGreen Diamond"), "GREEN_DIAMOND", RecipeType.ENHANCED_CRAFTING_TABLE, new ItemStack[] {null, new ItemStack(Material.DIAMOND), null, null, new ItemStack(Material.DIRT), null, null, new ItemStack(Material.DIAMOND), null});`
 ***
 
-## Level 2: Creating your own Block
+## Level 3: Creating your own Block
 
 As you probably know, you can place Slimefun Blocks and they will appear in your Minecraft World.
 You can interact with them and some even consume Power.
@@ -89,7 +90,7 @@ Just make sure to use a Block as the ItemStack such as Material.DIAMOND_BLOCK fo
 `SlimefunItem item = new SlimefunItem(category, new CustomItem(new MaterialData(Material.DIAMOND_BLOCK), "&aGreen Diamond Block"), "GREEN_DIAMOND_BLOCK", RecipeType.ENHANCED_CRAFTING_TABLE, new ItemStack[] {null, new ItemStack(Material.DIAMOND), null, null, new ItemStack(Material.DIRT), null, null, new ItemStack(Material.DIAMOND_BLOCK), null});`
 ***
 
-## Level 3: Registering your Slimefun Item/Block and adding a Research
+## Level 4: Registering your Slimefun Item/Block and adding a Research
 
 Now your Slimefun Item/Block will not yet appear in the Slimefun Guide, nor will your Category as there are no Items inside. You first have to register your Slimefun Item by calling SlimefunItem#register()
 
