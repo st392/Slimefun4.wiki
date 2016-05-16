@@ -12,8 +12,10 @@ The Auto Disenchanter is a machine that is used to take off Enchantments via Enc
 
 The Auto-Disenchanter has a buffer of 128 J
 
-| # of Enchantments | J per sec | Time | Total |
+| Amount of Enchantments | J per sec | Time | Total |
 | :-----------------: | :---------: | :----: | :-----: |
-|One|18 J/sec|1m 40s|1.8 kJ|
-|Two|18 J/sec|3m 20s|3.6 kJ|
+|1|18 J/sec|1m 40s|1.8 kJ|
+|2|18 J/sec|3m 20s|3.6 kJ|
+|3|18 J/sec|5m 00s|5.4 kJ|
+|4|18 J/sec|6m 40s|7.2 kJ|
 etc...
