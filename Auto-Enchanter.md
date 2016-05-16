@@ -14,7 +14,9 @@ The Auto-Enchanter has a buffer of 128 J
 
 | # of Enchantments | J per sec | Time | Total |
 | :-----------------: | :---------: | :----: | :-----: |
-|One|18 J/sec|1m 15s|1.35 kJ|
-|Two|18 J/sec|2m 30s|2.7 kJ|
+|1|18 J/sec|1m 15s|1.35 kJ|
+|2|18 J/sec|2m 30s|2.7 kJ|
+|3|18 J/sec|3m 45s|4.05 kJ|
+|4|18 J/sec|5m 00s|5.4 kJ|
 etc...
 
